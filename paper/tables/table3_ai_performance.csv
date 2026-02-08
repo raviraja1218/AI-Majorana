@@ -1,0 +1,5 @@
+Model,Architecture,Input Features,Target Metric,Performance,Training Time
+DNN Baseline,256-128-64-1,6 topological,Yield probability,AUC = 0.9972,10.2 seconds
+Gap Predictor (MLP),128-64-1,6 fabrication,Topological gap,R² = 0.9730,45.7 seconds
+Vision Transformer,ViT-Base (12L),64×64 spectra,MZM classification,Accuracy = 1.000,128.5 seconds
+Ensemble,Weighted average,All three,Yield prediction,AUC = 0.9980,N/A

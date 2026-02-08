@@ -1,0 +1,5 @@
+Method,Best Reward,Average Reward,Iterations,Time,Samples,Yield Estimate
+Random Search,0.854,0.448,10000,15.2s,10000,85.4%
+Bayesian Optimization,0.745,0.384,1000,45.7s,1000,74.5%
+Reinforcement Learning (100k),0.74056,0.45486,100000,overnight,100000,74.1%
+Reinforcement Learning (100),0.57358,0.41040,100,31.1s,100,64.1%

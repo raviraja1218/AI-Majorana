@@ -1,0 +1,22 @@
+{
+  "table_files": [
+    "table1_fabrication_parameters.csv",
+    "table2_defect_statistics.csv",
+    "table3_ai_performance.csv",
+    "table4_optimization_results.csv",
+    "table5_yield_statistics.csv",
+    "table6_sensitivity_rankings.csv",
+    "table7_dataset_statistics.csv",
+    "table8_experimental_guide.csv"
+  ],
+  "description": [
+    "Fabrication parameters",
+    "Defect statistics",
+    "AI performance",
+    "Optimization results",
+    "Yield statistics",
+    "Sensitivity rankings",
+    "Dataset statistics",
+    "Experimental guide"
+  ]
+}

@@ -1,0 +1,19 @@
+\section{Methods}
+
+\subsection{Nanofabrication Simulation}
+We modeled InSb nanowire growth with Al shells using analytical defect models validated against transmission electron microscopy and atomic force microscopy measurements. Interface roughness was modeled as a Gaussian random field with exponential correlation, thickness variations as temperature-correlated fluctuations, chemical disorder as Anderson-type random potential, spin-orbit modulation from strain variations, and vortex formation probability from defect pinning.
+
+\subsection{Quantum Transport Calculation}
+We implemented the Bogoliubov-de Gennes Hamiltonian for InSb-Al nanowires in Kwant 1.5.0. The tight-binding model included: proximity-induced superconductivity ($\Delta = 0.2$ meV), Rashba spin-orbit coupling ($\alpha = 0.5$ eVÅ), Zeeman energy from magnetic field, and disorder potentials mapped from the defect models. Conductance was computed using the scattering matrix approach at zero temperature.
+
+\subsection{Machine Learning Models}
+The DNN consisted of three hidden layers (256-128-64 neurons) with ReLU activations, batch normalization, and dropout (0.3, 0.3, 0.2). Training used Adam optimizer with learning rate $10^{-3}$, binary cross-entropy loss, and early stopping. The PINN included physics constraints: $\partial\Delta_{\mathrm{top}}/\partial(\mathrm{disorder}) \leq 0$ and $\Delta_{\mathrm{top}} \in [0.01, 0.2]$ meV. The Vision Transformer used 12 layers with 12 attention heads, trained on 64$\times$64 conductance spectra.
+
+\subsection{Reinforcement Learning Setup}
+We defined a custom Gym environment with state space (6 normalized fabrication parameters), action space ($\pm$0.01 adjustments per parameter), and reward function: $r = 0.5\times(\Delta_{\mathrm{top}}/0.2) + 0.3\times P_{\mathrm{yield}} + 0.2\times\mathrm{uniformity}$. The PPO agent used policy and value networks with two hidden layers (128 neurons each), learning rate $3\times10^{-4}$ with linear decay, and entropy coefficient 0.01 for exploration.
+
+\subsection{Validation Framework}
+We validated against experimental data from: (1) Microsoft Majorana-1 (2025) for interface roughness, (2) Krogstrup et al. (2015) for Al thickness distributions, and (3) Das et al. (2012) for disorder-correlation relationships. Physics validation ensured all optimized parameters were within experimentally feasible ranges. Robustness testing added Gaussian noise (5\%, 10\%, 15\%) to parameters and evaluated yield degradation.
+
+\subsection{Code and Data Availability}
+All code is available at [GitHub repository URL]. The complete dataset of 50,000 nanowire configurations with transport features and predictions is available at [Zenodo DOI]. The interactive dashboard is deployed at [Dashboard URL].

@@ -1,0 +1,56 @@
+# ADJUSTED CONFIGURATION FOR 7GB RAM SYSTEM
+
+project:
+  name: "Majorana_AI_Optimization"
+  version: "1.0.0-ram-optimized"
+  target_publication: "Nature Communications"
+  timeline: "Spring 2026"
+  note: "Reduced scale due to 7GB RAM limitation"
+
+paths:
+  data_root: "~/Research/Datasets/Majorana_Simulations"
+  project_root: "~/Research/Projects/Majorana_AI_Optimization"
+  outputs: "outputs"
+
+environment:
+  python_version: "3.10"
+  conda_env: "majorana_ai"
+  cuda_version: "12.7"  # Your system has CUDA 12.7
+
+hardware:
+  gpu_available: true
+  gpu_model: "NVIDIA GeForce RTX 4050 6GB"
+  system_ram_gb: 7.4
+  available_ram_gb: 5.1
+  swap_gb: 8
+  min_required_ram_gb: 32
+  status: "LIMITED_RAM_WORKAROUND"
+
+# REDUCED SCALE FOR MEMORY CONSTRAINTS
+dataset:
+  original_target_samples: 50000
+  adjusted_samples: 10000  # Reduced by 80%
+  train_split: 0.70
+  val_split: 0.15
+  test_split: 0.15
+  feature_count: 13
+
+# MEMORY OPTIMIZATION SETTINGS
+optimization:
+  use_memory_mapping: true
+  chunk_size: 1000  # Process in chunks of 1000 samples
+  delete_intermediate_files: true
+  use_analytical_approximations: true  # Instead of heavy FEM
+  batch_size_training: 32  # Reduced from 64
+
+model_targets:
+  pinn_correlation: ">0.90"  # Slightly reduced expectation
+  ensemble_auc: ">0.90"
+  rl_yield_improvement: ">20%"
+  vision_transformer_accuracy: ">95%"
+
+phases_adjustments:
+  phase2: "Use analytical defect models instead of FEM"
+  phase3: "Process in chunks, use sparse matrices"
+  phase4: "Smaller batch sizes, gradient accumulation"
+  phase5: "Simplified RL environment"

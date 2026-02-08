@@ -1,0 +1,7 @@
+Feature,SHAP_Value,Absolute_Impact
+Magnetic Field,0.0612,0.0612
+Disorder Strength,-0.047,0.047
+Robustness Score,0.0467,0.0467
+Interface Roughness,-0.0384,0.0384
+Al Thickness,0.0291,0.0291
+Growth Temperature,0.0187,0.0187

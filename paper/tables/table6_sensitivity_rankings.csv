@@ -1,0 +1,7 @@
+Rank,Parameter,SHAP Value,Impact Direction,Physics Interpretation
+1,Magnetic Field,0.0612,Positive,Drives topological phase
+2,Disorder Strength,-0.047,Negative,Suppresses superconductivity
+3,Robustness Score,0.0467,Positive,Indicates protection
+4,Interface Roughness,-0.0384,Negative,Affects proximity effect
+5,Al Thickness,0.0291,Positive,Thicker shells better
+6,Growth Temperature,0.0187,Positive,Optimal at 375°C

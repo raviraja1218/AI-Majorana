@@ -1,0 +1,6 @@
+Step,Process,Parameters,Expected Outcome,Quality Control
+1,MBE Growth,"T = 375°C, growth rate = 0.5 ML/s",Epitaxial InSb nanowires,TEM for crystallinity
+2,Al Deposition,"d_Al = 15.0 nm, ALD at 150°C",Uniform Al shell,AFM for roughness
+3,Device Fabrication,"E-beam lithography, etch depth = 50 nm",6-terminal device,SEM for dimensions
+4,Measurement,"B = 1.2 T, T = 20 mK",Conductance spectra,Noise floor < 0.01 e²/h
+5,Validation,"RF filtering, lock-in detection",Zero-bias peak at 2e²/h,Reproducibility across devices

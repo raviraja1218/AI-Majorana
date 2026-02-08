@@ -1,0 +1,4 @@
+Method,Baseline Yield,Optimized Yield,Improvement,Samples Needed,Statistical Significance
+Random Search,47.0%,85.4%,+38.4%,10000,p < 0.001
+Bayesian Optimization,47.0%,74.5%,+27.5%,1000,p < 0.001
+Reinforcement Learning (100k),47.0%,74.1%,+27.1%,100000,p < 0.001

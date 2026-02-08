@@ -1,0 +1,11 @@
+\section{Discussion}
+
+Our framework demonstrates that machine learning can significantly accelerate the optimization of Majorana nanowires, moving from months of trial-and-error experimentation to hours of computational exploration. The key insight is that ML need not replace physics but can instead be guided by it, as shown by our physics-informed data generation and model constraints.
+
+The 27.1\% yield improvement predicted by our RL agent, if realized experimentally, would represent a major advance for topological quantum computing efforts. More importantly, our framework provides not just optimized parameters but also physical understanding through SHAP analysis and sensitivity visualization. Experimentalists can see not only what parameters to use but why they matter.
+
+Several limitations should be noted. First, our predictions rely on quantum transport simulations that, while validated against experimental data, cannot capture all complexities of real devices. Second, the conductance spectra used for Vision Transformer training are synthetic; future work should incorporate experimental spectra. Third, our framework currently optimizes for yield alone; extending to multi-objective optimization (e.g., maximizing both yield and coherence time) is an important direction.
+
+Our interactive dashboard bridges the gap between computational research and experimental implementation. By providing real-time, interpretable predictions, we lower the barrier for experimentalists to use ML in their daily work. The dashboard's design—focusing on physics insights rather than ML details—follows best practices for scientific tool development.
+
+Looking forward, our framework can be extended to other quantum devices, such as topological insulator junctions or gate-defined quantum dots. The combination of physics-based simulation, multi-modal AI, and interactive visualization provides a template for accelerating the development of complex quantum technologies.
